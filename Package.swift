@@ -4,42 +4,40 @@
 import PackageDescription
 
 let package = Package(
-  name: "KokoroSwift",
+  name: "kokoro-mitwa",
   platforms: [
     .iOS(.v18), .macOS(.v15)
   ],
   products: [
     .library(
-      name: "KokoroSwift",
+      name: "KokoroMitwa",
       type: .dynamic,
-      targets: ["KokoroSwift"]
+      targets: ["KokoroMitwa"]
     ),
   ],
   dependencies: [
     .package(url: "https://github.com/ml-explore/mlx-swift", from: "0.30.6"),
-    // .package(url: "https://github.com/mlalma/eSpeakNGSwift", from: "1.0.1"),
-    .package(url: "https://github.com/mlalma/MisakiSwift", from: "1.0.4"),
-    .package(url: "https://github.com/mlalma/MLXUtilsLibrary.git", from: "0.0.6")
+    .package(url: "https://github.com/mitwaia/misaki-mitwa", branch: "main"),
+    .package(url: "https://github.com/mitwaia/Utils-Mitwa", from: "0.0.6")
   ],
   targets: [
     .target(
-      name: "KokoroSwift",
+      name: "KokoroMitwa",
       dependencies: [
         .product(name: "MLX", package: "mlx-swift"),
         .product(name: "MLXNN", package: "mlx-swift"),
         .product(name: "MLXRandom", package: "mlx-swift"),
         .product(name: "MLXFFT", package: "mlx-swift"),
-        // .product(name: "eSpeakNGLib", package: "eSpeakNGSwift"),
-        .product(name: "MisakiSwift", package: "MisakiSwift"),
-        .product(name: "MLXUtilsLibrary", package: "MLXUtilsLibrary")
+        .product(name: "MisakiMitwa", package: "misaki-mitwa"),
+        .product(name: "MLXUtilsMitwa", package: "Utils-Mitwa")
       ],
       resources: [
        .copy("../../Resources/")
       ]
     ),
     .testTarget(
-      name: "KokoroSwiftTests",
-      dependencies: ["KokoroSwift"]
+      name: "KokoroMitwaTests",
+      dependencies: ["KokoroMitwa"]
     ),
   ]
 )

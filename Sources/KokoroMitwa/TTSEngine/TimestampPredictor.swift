@@ -4,7 +4,7 @@
 import Foundation
 import MLX
 import MLXNN
-import MLXUtilsLibrary
+import MLXUtilsMitwa
 
 class TimestampPredictor {
   private init() {}

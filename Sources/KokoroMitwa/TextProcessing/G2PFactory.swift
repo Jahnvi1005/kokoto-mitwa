@@ -33,7 +33,7 @@ final class G2PFactory {
     switch engine {
     
     case .misaki:
-#if canImport(MisakiSwift)
+#if canImport(MisakiMitwa)
       return MisakiG2PProcessor()
 #else
       throw G2PError.noSuchEngine

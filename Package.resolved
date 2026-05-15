@@ -1,13 +1,13 @@
 {
-  "originHash" : "2a642eea185d1cd2df77a1ce8488167c61ec01d98b8df522649b401b25cb095d",
+  "originHash" : "6dfb517563062b78cbcfb73f5e7f54de5d3214ca20a9eea9f8eaf0e8948f9856",
   "pins" : [
     {
-      "identity" : "misakiswift",
+      "identity" : "misaki-mitwa",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/mlalma/MisakiSwift",
+      "location" : "https://github.com/mitwaia/misaki-mitwa",
       "state" : {
-        "revision" : "dd594b87dcf7b2a9915be09ca44d38172e7c9dab",
-        "version" : "1.0.4"
+        "branch" : "main",
+        "revision" : "45c89750160f203316334a92793ce0c872a3d7e6"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ml-explore/mlx-swift",
       "state" : {
-        "revision" : "072b684acaae80b6a463abab3a103732f33774bf",
-        "version" : "0.29.1"
+        "revision" : "61b9e011e09a62b489f6bd647958f1555bdf2896",
+        "version" : "0.31.3"
       }
     },
     {
