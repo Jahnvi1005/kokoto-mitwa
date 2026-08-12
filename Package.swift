@@ -32,7 +32,7 @@ let package = Package(
         .product(name: "MLXUtilsMitwa", package: "Utils-Mitwa")
       ],
       resources: [
-       .copy("../../Resources/")
+       .copy("../../Resources")
       ]
     ),
     .testTarget(
